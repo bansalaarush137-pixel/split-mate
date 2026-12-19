@@ -1,0 +1,14 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><meta name="theme-color" content="#0b1220"><link rel="manifest" href="manifest.json"><link rel="apple-touch-icon" href="icons/icon-192.png"><meta name="mobile-web-app-capable" content="yes"><title>SplitMate · Admin</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600&family=Sora:wght@600;700&display=swap"><link rel="stylesheet" href="css/style.css"></head>
+<body data-page="admin"><div class="app"><aside class="side" id="side"></aside><div class="content"><header class="top" id="top"></header><main>
+<div class="card" style="margin-bottom:16px"><h3>Add a member</h3>
+<div class="form"><div><label for="n">Full name</label><input id="n" maxlength="40"></div>
+<div><label for="un">Username</label><input id="un" maxlength="20" autocapitalize="none"></div>
+<div><label for="pw1">Temporary password</label><input id="pw1" type="text" minlength="8"></div>
+<div><label for="ro">Role</label><select id="ro"><option value="member">Member</option><option value="admin">Administrator</option></select></div>
+<button class="btn" id="add">Create account</button></div>
+<button class="btn ghost sm" id="gen" type="button">Generate password</button>
+<div class="ok" id="made"></div><div class="err" id="err"></div></div>
+<div class="card"><h3>Members</h3><table><thead><tr><th>Name</th><th>Username</th><th>Role</th><th>Status</th><th></th></tr></thead><tbody id="rows"><tr><td colspan="5" style="color:var(--mute)">Sign in to load members.</td></tr></tbody></table></div>
+<div class="card" style="margin-top:16px"><h3>Activity history (all groups)</h3><div id="acts"></div></div><p style="color:var(--mute);font-size:13px;margin-top:14px;max-width:640px">Share each login privately. Members can change their own password with the Password button in the sidebar.</p>
+</main></div></div><nav class="bottom" id="bottom"></nav><script src="js/app.js"></script><script type="module" src="js/auth.js"></script><script type="module" src="js/admin.js"></script></body></html>
